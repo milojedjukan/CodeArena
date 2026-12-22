@@ -1,0 +1,6 @@
+@Judge_HostAddress = http://localhost:5246
+
+GET {{Judge_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

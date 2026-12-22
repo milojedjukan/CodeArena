@@ -1,0 +1,6 @@
+@ProblemCatalog_HostAddress = http://localhost:5120
+
+GET {{ProblemCatalog_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

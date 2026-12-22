@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Services/">
+    <Project Path="src/Services/ApiGateway/ApiGateway.csproj" />
+    <Project Path="src/Services/Identity/Identity.csproj" />
+    <Project Path="src/Services/Judge/Judge.csproj" />
+    <Project Path="src/Services/Notification/Notification.csproj" />
+    <Project Path="src/Services/ProblemCatalog/ProblemCatalog.csproj" />
+    <Project Path="src/Services/Ranking/Ranking.csproj" />
+    <Project Path="src/Services/Submission/Submission.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ApiGateway.Tests/ApiGateway.Tests.csproj" />
+    <Project Path="tests/Identity.Tests/Identity.Tests.csproj" />
+    <Project Path="tests/Judge.Tests/Judge.Tests.csproj" />
+    <Project Path="tests/Notification.Tests/Notification.Tests.csproj" />
+    <Project Path="tests/ProblemCatalog.Tests/ProblemCatalog.Tests.csproj" />
+    <Project Path="tests/Ranking.Tests/Ranking.Tests.csproj" />
+    <Project Path="tests/Submission.Tests/Submission.Tests.csproj" />
+  </Folder>
+</Solution>
